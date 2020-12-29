@@ -51,3 +51,7 @@ formated the same way as tests.json
 * 0 => ip-check
 * 1 => http-check
 * 2 => https-check
+
+### Ports
+http runs on port 8284 by default  
+https runs on port 8285 by default
